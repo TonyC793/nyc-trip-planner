@@ -125,6 +125,9 @@ Always apply `preferences.md` when planning.
    Gay City News, Them, venue & bar Instagram pages, Reddit (r/nyc, r/AskNYC, r/FoodNYC,
    r/gaynyc — use old.reddit.com or `.json`), 小红书 (xiaohongshu.com search), Playbill,
    BroadwayWorld, museum/gallery sites. If a site blocks automated access, note it and move on.
+   **No late-night events in Queens or Brooklyn** (the user stays in Jersey City; unsafe/too far):
+   Queens/Brooklyn only for daytime/early-evening things that end by ~21:00. Late-night parties,
+   NYE parties and club nights → Manhattan (ideally near a PATH station) or Jersey City/Hoboken.
 2. Pick the 5–8 best, each with real dates within 2026-12-12 – 2027-01-11 when possible.
    `trip.py rec-add recs.json` (fields: 名称, emoji, 类型, 活动时间, 活动日期, 地点, 区域, 链接, 简介).
 3. **Grow 地点库 a little every day (quality over quantity).** Events are the main part of the
